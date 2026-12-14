@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#79c0ff"/><stop offset="0.5" stop-color="#388bfd"/><stop offset="1" stop-color="#79c0ff"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;600 0;0 0" dur="6s" repeatCount="indefinite"/>
+  </linearGradient><filter id="f" x="-20%" y="-50%" width="140%" height="200%">
+    <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="b"/>
+    <feComponentTransfer in="b" result="g"><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+    <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="w" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f0f6fc"/><stop offset="0.5" stop-color="#b1bac4"/><stop offset="1" stop-color="#f0f6fc"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;600 0;0 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient></defs>
+  <rect x="1" y="1" width="1198" height="278" rx="22" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <g filter="url(#f)" fill="none" stroke="url(#g)" stroke-linecap="round">
+    <text stroke="url(#w)" x="600" y="132" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="92" font-weight="800" stroke-width="2.6" letter-spacing="2">Karim Sovero</text>
+    <path stroke="url(#w)" stroke-width="3" d="M40 224 C 200 184, 340 264, 500 224 S 800 184, 960 224 S 1120 250, 1160 224">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M40 224 C 200 184, 340 264, 500 224 S 800 184, 960 224 S 1120 250, 1160 224;
+                M40 224 C 200 260, 340 188, 500 224 S 800 262, 960 224 S 1120 198, 1160 224;
+                M40 224 C 200 184, 340 264, 500 224 S 800 184, 960 224 S 1120 250, 1160 224"/>
+    </path>
+  </g>
+  <text x="600" y="182" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#8b949e" letter-spacing="1">Diseño y Desarrollo de Software · TECSUP</text>
+</svg>
